@@ -55,7 +55,7 @@
       "id": 1781269140251,
       "name": "Felix Ninaus",
       "email": "f.ninaus@holdhausnord.at",
-      "hours": 12,
+      "hours": 16,
       "vacDays": 35,
       "hoursHistory": [
         {
@@ -73,7 +73,14 @@
           "hours": -50
         }
       ],
-      "vacUsedOverride": 3
+      "vacUsedOverride": 3,
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "id": 1783595295646,
