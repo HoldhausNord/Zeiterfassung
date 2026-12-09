@@ -163,21 +163,6 @@
       "diaetKosten": 0
     },
     {
-      "id": 1796847776760,
-      "empId": 1781269140251,
-      "date": "2026-12-09",
-      "type": "arbeitszeit",
-      "from": "09:30",
-      "to": "20:30",
-      "break": 180,
-      "duration": 28800000,
-      "km": 0,
-      "kmKosten": 0,
-      "diaet": false,
-      "diaetKosten": 0,
-      "note": ""
-    },
-    {
       "id": 1796824596647,
       "empId": 1781269051742,
       "date": "2026-12-09",
