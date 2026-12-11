@@ -96,7 +96,13 @@
       "workDays": [
         5
       ],
-      "vacUsedOverride": null
+      "vacUsedOverride": null,
+      "hoursHistory": [
+        {
+          "from": "2026-01-01",
+          "hours": 7
+        }
+      ]
     },
     {
       "id": 1788951113648,
