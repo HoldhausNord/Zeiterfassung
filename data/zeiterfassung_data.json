@@ -96,7 +96,7 @@
       "workDays": [
         5
       ],
-      "vacUsedOverride": 10,
+      "vacUsedOverride": 0,
       "hoursHistory": [
         {
           "from": "2026-01-01",
